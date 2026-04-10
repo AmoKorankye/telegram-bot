@@ -1,0 +1,13 @@
+.env
+credentials.json
+token.json
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+*.db
+.mypy_cache/
+.ruff_cache/
+dist/
+*.egg-info/
+.claude/

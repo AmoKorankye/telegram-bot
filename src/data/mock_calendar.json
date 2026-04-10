@@ -1,0 +1,65 @@
+[
+  {
+    "id": "cal-001",
+    "title": "Team Standup",
+    "date": "2026-03-09",
+    "start_time": "09:00",
+    "end_time": "09:30",
+    "location": "Zoom",
+    "description": "Daily sync with the engineering team"
+  },
+  {
+    "id": "cal-002",
+    "title": "Lunch with Sarah",
+    "date": "2026-03-09",
+    "start_time": "12:00",
+    "end_time": "13:00",
+    "location": "Cafe Accra",
+    "description": "Catch up over lunch"
+  },
+  {
+    "id": "cal-003",
+    "title": "Code Review Session",
+    "date": "2026-03-09",
+    "start_time": "15:00",
+    "end_time": "16:00",
+    "location": "Google Meet",
+    "description": "Review PRs for the auth module"
+  },
+  {
+    "id": "cal-004",
+    "title": "Product Planning",
+    "date": "2026-03-10",
+    "start_time": "10:00",
+    "end_time": "11:30",
+    "location": "Conference Room B",
+    "description": "Q2 roadmap discussion"
+  },
+  {
+    "id": "cal-005",
+    "title": "1:1 with Manager",
+    "date": "2026-03-10",
+    "start_time": "14:00",
+    "end_time": "14:30",
+    "location": "Zoom",
+    "description": "Weekly check-in"
+  },
+  {
+    "id": "cal-006",
+    "title": "Gym Session",
+    "date": "2026-03-11",
+    "start_time": "07:00",
+    "end_time": "08:00",
+    "location": "MEST Fitness Center",
+    "description": "Morning workout"
+  },
+  {
+    "id": "cal-007",
+    "title": "Team Standup",
+    "date": "2026-03-10",
+    "start_time": "09:00",
+    "end_time": "09:30",
+    "location": "Zoom",
+    "description": "Daily sync with the engineering team"
+  }
+]

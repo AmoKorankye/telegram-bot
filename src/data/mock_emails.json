@@ -1,0 +1,62 @@
+[
+  {
+    "id": "email-001",
+    "from_addr": "sarah@company.com",
+    "from_name": "Sarah Mensah",
+    "to": "user@company.com",
+    "subject": "Lunch today?",
+    "body": "Hey! Are we still on for lunch at Cafe Accra today? I was thinking 12pm. Let me know if that works!",
+    "date": "2026-03-09T08:30:00",
+    "read": true
+  },
+  {
+    "id": "email-002",
+    "from_addr": "david@company.com",
+    "from_name": "David Asante",
+    "to": "user@company.com",
+    "subject": "Re: Q3 Report",
+    "body": "Hi, I've attached the updated Q3 report with the changes you suggested. Could you review Section 3 and let me know your thoughts by EOD? Thanks!",
+    "date": "2026-03-08T16:45:00",
+    "read": false
+  },
+  {
+    "id": "email-003",
+    "from_addr": "pm@company.com",
+    "from_name": "Ama Boateng",
+    "to": "user@company.com",
+    "subject": "Sprint Retro Notes",
+    "body": "Team, here are the key takeaways from our sprint retro:\n1. Better estimation needed for backend tasks\n2. Code reviews should happen within 24hrs\n3. Let's adopt pair programming for complex features\n\nPlease review and add any items I missed.",
+    "date": "2026-03-08T11:00:00",
+    "read": true
+  },
+  {
+    "id": "email-004",
+    "from_addr": "hr@company.com",
+    "from_name": "HR Team",
+    "to": "all@company.com",
+    "subject": "Office Closure - March 14",
+    "body": "Please note that the office will be closed on Friday, March 14 for Independence Day. Regular hours resume Monday, March 17.",
+    "date": "2026-03-07T09:00:00",
+    "read": true
+  },
+  {
+    "id": "email-005",
+    "from_addr": "sarah@company.com",
+    "from_name": "Sarah Mensah",
+    "to": "user@company.com",
+    "subject": "Auth module PR",
+    "body": "Hey, I pushed the changes for the auth module. Can you take a look at PR #47 when you get a chance? There's a tricky edge case with token refresh I'd love your input on.",
+    "date": "2026-03-09T07:15:00",
+    "read": false
+  },
+  {
+    "id": "email-006",
+    "from_addr": "manager@company.com",
+    "from_name": "Kwame Owusu",
+    "to": "user@company.com",
+    "subject": "1:1 Agenda",
+    "body": "For our 1:1 tomorrow, I'd like to discuss:\n- Your progress on the productivity agent project\n- Career development goals\n- Any blockers you need help with\n\nFeel free to add items!",
+    "date": "2026-03-09T06:00:00",
+    "read": false
+  }
+]
